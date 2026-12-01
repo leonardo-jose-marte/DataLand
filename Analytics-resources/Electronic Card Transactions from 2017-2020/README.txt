@@ -1,0 +1,17 @@
+Acerca de este conjunto de datos
+
+Este conjunto de datos contiene información valiosa sobre las transacciones con tarjetas electrónicas entre 2017 y 2020. Los datos provienen de una fuente confiable y se actualizaron por última vez el 2020-08-10. Pinta un panorama completo de los pagos electrónicos realizados durante este período e incluye variables importantes como la referencia de la serie, el período, el valor de los datos, el estado de supresión, la magnitud de las unidades, el tema, el grupo y cinco títulos (título_serie). Estos datos son útiles para explorar tendencias oportunas en la actividad de gasto con tarjetas electrónicas durante el período de 4 años entre 2017 y 2020, lo que los convierte en un activo invaluable para los investigadores que buscan comprender mejor los hábitos de compra en Nueva Zelanda. Este conjunto de datos ofrece a los analistas una visión sin precedentes del comportamiento del consumidor, permitiéndoles desarrollar estrategias destinadas a aumentar los volúmenes de transacciones o iniciativas de fidelización de clientes.
+
+Cómo utilizar el conjunto de datos
+
+Este conjunto de datos contiene información sobre transacciones con tarjetas electrónicas entre 2017 y 2020. Incluye datos sobre la referencia de la serie, período, valor del dato, estado de supresión, unidades de medida, magnitud, tema y grupo. El uso de este conjunto de datos puede brindarle información valiosa que puede ayudarlo a mejorar sus operaciones comerciales y tomar mejores decisiones.
+Por ejemplo, podría utilizar los valores de los datos para identificar patrones y tendencias en las ventas a lo largo del tiempo. También puedes utilizar los datos del período para determinar si ciertos meses tienen más ventas que otros. Finally, you could utilize the suppressed status to understand which transactions should or should not be included when making conclusions from your dataset.
+In order to use this dataset effectively it would be helpful for you to be familiar with database software such as Microsoft Access or SQLite database manager which is free and open source software for managing a variety of databases. Once familiar with database software of your choice it is important to understand how different fields interact together in order create meaningful results from queries such as finding out what kind of expenditure is done during different times of year or discovering what kind of products contribute most revenue during certain periods etc..
+It is also sensible for one become knowledgeable in some basic coding languages like Python - that have modules designed specifically for statistical analysis - so they are well equipped when it comes down crunching these kinds complex datasets into tangible insights!
+
+Ideas de investigación
+
+Visualizar cambios en los hábitos de gasto de los consumidores a lo largo del tiempo mediante el análisis de las columnas Valor_datos, UNIDADES y Magnitud.
+Analizar la correlación entre áreas con mayores volúmenes de gasto y factores socioeconómicos como el nivel de ingresos o la densidad de población aprovechando los detalles de Tema y Grupo.
+Predecir tendencias futuras en transacciones con tarjetas electrónicas a través de algoritmos de aprendizaje automático que utilizan datos históricos del conjunto de datos para hacer predicciones sobre patrones cambiantes de comportamientos de gasto de los consumidores a lo largo del tiempo en función de todas las columnas del conjunto de datos, por ejemplo, Serie_título_1, ESTADO, etc.
+
