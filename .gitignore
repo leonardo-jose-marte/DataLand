@@ -1,11 +1,15 @@
 # Local and generated course resources
-/database-samples-resources/sql-server-db-samples/database/wide-world-importers-db/wwi-ss2016.bak/
-/database-samples-resources/sql-server-db-samples/database/wide-world-importers-db/wwi-ss2026.bak/
-/Analytics-course-resources/01Excel-course-data-samples/business-case/Excel-prueba-tecnica/
-/Analytics-course-resources/02Power-BI-course-data-samples/Pbi-PushDataset/
-/Analytics-course-resources/02Power-BI-course-data-samples/power_bi/
-/database-samples-resources/Microsoft-Access-db-samples/resources/Nortwind/northwind-dev-edition/
-/database-samples-resources/Microsoft-Access-db-samples/resources/Nortwind/northwind-starter-edition/
+/database-resources/SQL-Server/database/wide-world-importers-db/wwi-ss2016.bak/
+/database-resources/SQL-Server/database/wide-world-importers-db/wwi-ss2026.bak/
+/00courses/ANALYSIS/02Excel/exercices/business-case/Excel-prueba-tecnica/
+/00courses/ANALYSIS/04PowerBI/power-bi-exercices/
+/database-resources/Microsoft-Access/resources/Nortwind/northwind-dev-edition/
+/database-resources/Microsoft-Access/resources/Nortwind/northwind-starter-edition/
+/database-resources/AzureSQL/contoso-data-warehouse-db/CSVs/FactInventory.csv
+/database-resources/AzureSQL/contoso-data-warehouse-db/CSVs/FactOnlineSales.csv
+/database-resources/AzureSQL/contoso-data-warehouse-db/CSVs/FactSales.csv
+/database-resources/AzureSQL/contoso-data-warehouse-db/CSVs/FactSalesQuota.csv
+/database-resources/AzureSQL/contoso-data-warehouse-db/CSVs/FactStrategyPlan.csv
 
 # Operating system files
 Thumbs.db
